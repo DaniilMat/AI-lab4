@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+client.py
+download_model.py
+*.ipynb
+README.md
